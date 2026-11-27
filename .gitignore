@@ -1,0 +1,50 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+reports/*.pdf
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# Node / React
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Reports and scan data
+reports/*
+!reports/.gitkeep
+data/*
+!data/README.md
+
+# Logs
+logs/
+*.log
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
